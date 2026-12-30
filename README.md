@@ -4,5 +4,7 @@ Muhammad Ramzan
 
 ## How to run
 
+```bash
 javac *.java
 java GradeTracker
+```
